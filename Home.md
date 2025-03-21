@@ -1,5 +1,5 @@
 <p align="center">
-      <img src="https://i.postimg.cc/xC4Dv08C/image.png" alt="Project Logo Url" width="726">
+      <img src="https://i.postimg.cc/NFQLcLqK/no-problem.gif" alt="Project Logo Url" width="726">
 </p>
 
 ## Описание проекта
