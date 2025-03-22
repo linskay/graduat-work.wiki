@@ -181,7 +181,7 @@ GET /ads
 **Запрос**
 
 ```http
-POST/ads
+POST /ads
 ```
 
 **Тело запроса**
