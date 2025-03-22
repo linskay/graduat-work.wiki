@@ -30,7 +30,7 @@ _Таким образом, наш проект направлен на созд
 
 * [User Stories и требования](https://github.com/linskay/graduat-work/wiki/User-Stories-%D0%B8-%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)
 * [Установка и настройка окружения](https://trychatgpt.ru/chat/67d85f87979d9d7172a4ab48#)
-* [API и эндпоинты](https://trychatgpt.ru/chat/67d85f87979d9d7172a4ab48#)
+* [API и эндпоинты](https://github.com/linskay/graduat-work/wiki/API-%D0%B8-%D1%8D%D0%BD%D0%B4%D0%BF%D0%BE%D0%B8%D0%BD%D1%82%D1%8B)
 * [Тестирование и качество кода](https://trychatgpt.ru/chat/67d85f87979d9d7172a4ab48#)
 * [Развертывание и управление версиями](https://trychatgpt.ru/chat/67d85f87979d9d7172a4ab48#)
 * [Управление зависимостями и конфигурация](https://trychatgpt.ru/chat/67d85f87979d9d7172a4ab48#)
