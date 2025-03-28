@@ -337,7 +337,8 @@ POST /ads/{id}/comments
 **Запрос**
 
 ```http
-GET /ads/{id}/comments```
+GET /ads/{id}/comments
+```
 
 **Ответ**
 
@@ -402,7 +403,7 @@ DELETE /ads/{id}/comments/{commentId}
 200 | OK
 ```
 
-## Health Check
+## 5. Health Check
 
 ### Проверка состояния приложения
 
@@ -421,25 +422,4 @@ GET /health
   "version": "0.0.1-SNAPSHOT"
 }
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
