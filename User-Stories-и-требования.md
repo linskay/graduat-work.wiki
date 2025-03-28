@@ -1,7 +1,9 @@
 
 ## User Stories
 
-![User Story](https://github.com/user-attachments/assets/3ad00432-fa7c-43e8-ac02-335713961707)
+<p align="center">
+      <img src="https://i.postimg.cc/wj2T0vZx/image.png" alt="User Story" width="726">
+</p>
 
 
 ## Функциональные требования
