@@ -1,9 +1,6 @@
-
 ## User Stories
 
-<p align="center">
-      <img src="https://i.postimg.cc/wj2T0vZx/image.png" alt="User Story" width="726">
-</p>
+![Как пользователь, я хочу оставлять комментарии под объявлениями, чтобы взаимодействовать с другими пользователями и задавать вопросы](https://github.com/user-attachments/assets/60bc5e5b-9909-478f-979b-342c315525c1)
 
 
 ## Функциональные требования
