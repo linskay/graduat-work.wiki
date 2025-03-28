@@ -387,9 +387,7 @@ PUT /ads/{id}/comments/{commentId}
 }
 ```
 
-DELETE
-/ads/{id}/comments/{commentId}
-Удаление комментария
+### Удаление комментария
 
 **Запрос**
 
